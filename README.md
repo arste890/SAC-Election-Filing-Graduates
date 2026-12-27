@@ -14,7 +14,7 @@
 
 ## Overview
 
-This repository contains original front-end assets (HTML and CSS) developed by **StevensIT**, a division of **StevensED LLC**.  
+This repository contains original front-end assets (HTML and CSS) developed by **StevensED LLC**.  
 These materials are protected under the **StevensIT License v1.0**, and are intended solely for **non-commercial**, **educational**, **personal**, or **research-based** use.
 
 ## License & Attribution
@@ -23,7 +23,7 @@ All contents of this repository are licensed under the **StevensIT License v1.0*
 Commercial use, sublicensing, redistribution, or modification for profit is **strictly prohibited** without prior written permission.  
 Any permitted use must include proper attribution:
 
-> "Developed by StevensIT, a Division of StevensED LLC. Used under the StevensIT License v1.0."
+> "Developed by StevensED LLC. Used under the StevensIT License v1.0."
 
 Please refer to the [LICENSE](./LICENSE.md) file for full terms and conditions.
 
@@ -31,7 +31,7 @@ Please refer to the [LICENSE](./LICENSE.md) file for full terms and conditions.
 
 To request commercial licensing or obtain written permission for broader use, please contact:
 
-**StevensIT**  
+**StevensED LLC**  
 Email: report@StevensED.org  
 Website: [IT.StevensED.org](https://IT.StevensED.org)
 

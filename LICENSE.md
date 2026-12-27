@@ -3,9 +3,9 @@
 
 ## 1. Grant of License
 
-Subject to the terms and conditions set forth herein, **StevensED LLC**, a Utah limited liability company doing business as **StevensIT** ("Licensor"), hereby grants to any individual or entity ("Licensee") a limited, non-exclusive, non-transferable, and royalty-free license to view, access, and reproduce the content contained in this GitHub repository (the “Licensed Materials”) solely for **non-commercial**, **personal**, **educational**, or **research** purposes.
+Subject to the terms and conditions set forth herein, **StevensED LLC**, a Utah limited liability company ("Licensor"), hereby grants to any individual or entity ("Licensee") a limited, non-exclusive, non-transferable, and royalty-free license to view, access, and reproduce the content contained in this GitHub repository (the “Licensed Materials”) solely for **non-commercial**, **personal**, **educational**, or **research** purposes.
 
-This license applies only to public repositories hosted under the **StevensIT** GitHub namespace and does **not** extend to any other works or services offered by StevensED LLC or StevensIT.
+This license applies only to repositories published by StevensED LLC that include this file. It does **not** extend to any other works or services offered by StevensED LLC.
 
 This license does not grant any rights to distribute, modify, sublicense, publicly perform, display, or create derivative works from the Licensed Materials, except where explicitly permitted by the Licensor in writing.
 
@@ -42,7 +42,7 @@ Any unauthorized commercial use is a violation of this license and may result in
 
 All permitted uses of the Licensed Materials must include the following attribution:
 
-> "Developed by StevensIT, a Division of StevensED LLC. Used under the StevensIT License v1.0."
+> "Developed by StevensED LLC. Used under the StevensIT License v1.0."
 
 This attribution must appear clearly in the footer of any web interface, citation section, README, or other public-facing medium where the Licensed Materials are used or referenced.
 
@@ -50,9 +50,9 @@ This attribution must appear clearly in the footer of any web interface, citatio
 
 ## 5. Ownership and Reservation of Rights
 
-All right, title, and interest in and to the Licensed Materials remain exclusively with **StevensED LLC**, including its registered DBA, **StevensIT**.
+All right, title, and interest in and to the Licensed Materials remain exclusively with **StevensED LLC**.
 
-The name **StevensIT**, its associated logos, marks, visual identity elements, and affiliated branding are protected and may not be used in derivative or unrelated works without prior written consent.
+**StevensIT** is a brand of StevensED LLC. The name **StevensIT**, its associated logos, marks, visual identity elements, and affiliated branding are protected and may not be used in derivative or unrelated works without prior written consent.
 
 ---
 
@@ -98,8 +98,7 @@ Any dispute arising from or related to this License shall be subject to the excl
 
 For commercial licensing, extended usage rights, or media inquiries, please contact:
 
-**StevensIT**  
-A Division of StevensED LLC  
+**StevensED LLC**  
 Email: report@StevensED.org  
 Website: [StevensIT.org](https://stevensed.org/stevensit)  
 
